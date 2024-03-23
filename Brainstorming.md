@@ -12,7 +12,7 @@
     - Si el envío tiene el estado de *reprogramado*, se creará uno nuevo pero con los mismo N productos. (Se creará con el estado *programado*)
 
 #### Reunión con Gustavo
-- En el registro de envío. Se va eliminar las opciones de cambio con costo y cambio sin costo y la URL de maps. Al final solo quedará contra entrega y solo entregar.
+- En el registro de envío. Se va eliminar las opciones de cambio con costo y cambio sin costo y la URL de maps. Al final solo quedará contra entrega y solo entregar (esto es la variable modo de entrega en la bd).
 - El cardex debe ser un obligatorio en esta versión, en especial en la sección del almacén. Varios clientes se han ido por este motivo.
 - Actualizaciones en realtime.
 - Exportar excel en todas las tablas.
